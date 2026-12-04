@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Perfuração de poços em Medianeira | Medi Poços Artesiano</title>
+  <meta name="description" content="Perfuração e construção de poços de água em Medianeira, Paraná, para propriedades rurais, residências e empresas. Peça seu orçamento pelo WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Medi Poços Artesiano">
+  <meta property="og:title" content="Perfuração de poços em Medianeira | Medi Poços Artesiano">
+  <meta property="og:description" content="Perfuração e construção de poços de água para propriedades rurais, residências e empresas. Peça seu orçamento pelo WhatsApp.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="./marca.svg" type="image/svg+xml">
+  <!-- primeira pintura: nunca a página crua. A folha do site vem em <link> (segura a pintura até chegar), nunca pelo JS.
+       O que entra por tempo só se esconde com o JS no ar (classe .js); se ele não subir em 4 s, a trava cai e a página
+       aparece inteira. -->
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      // ?animar liga as animações mesmo com elas desligadas no sistema, e o navegador lembra; ?animar=0 desfaz
+      var pedido = new URLSearchParams(location.search).get('animar'), anima = pedido !== null && pedido !== '0';
+      try {
+        if (pedido !== null) anima ? localStorage.setItem('animar', '1') : localStorage.removeItem('animar');
+        anima = localStorage.getItem('animar') === '1';
+      } catch (e) {}
+      if (!anima && matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('reduzido', 'estatica');
+      setTimeout(function () { if (!window.__paginaViva) d.classList.remove('js'); }, 4000);
+    })();
+  </script>
+  <style>html{color:#102c46;background:#fff}body{margin:0}html:not(.assentou) *,html:not(.assentou) :before,html:not(.assentou) :after{transition:none!important}</style>
+  <link rel="preload" as="image" href="./video/montagem.webp" fetchpriority="high">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LocalBusiness","name":"Medi Poços Artesiano","description":"Perfuração e construção de poços de água para propriedades rurais, residências e empresas.","telephone":"+5545999212203","address":{"@type":"PostalAddress","addressLocality":"Medianeira","addressRegion":"PR","addressCountry":"BR"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Como solicito um orçamento?","acceptedAnswer":{"@type":"Answer","text":"Envie uma mensagem para o WhatsApp (45) 99921-2203 ou monte o pedido nesta página e abra a conversa com o texto pronto."}},{"@type":"Question","name":"Quais informações devo enviar?","acceptedAnswer":{"@type":"Answer","text":"Diga a cidade ou localidade, para que a água será usada e se já existe poço no local. A equipe pede o que mais for necessário."}},{"@type":"Question","name":"A profundidade é definida antes da visita?","acceptedAnswer":{"@type":"Answer","text":"A profundidade depende das condições do terreno. Por isso a equipe avalia as informações do local antes de apresentar as condições do serviço."}},{"@type":"Question","name":"Quais regiões são atendidas?","acceptedAnswer":{"@type":"Answer","text":"A Medi Poços fica em Medianeira, no Paraná. Entre em contato para consultar a disponibilidade de atendimento na sua região."}},{"@type":"Question","name":"Quais serviços a Medi Poços oferece?","acceptedAnswer":{"@type":"Answer","text":"Perfuração e construção de poços de água para propriedades rurais, residências e empresas."}}]}]}</script>
+  <meta name="robots" content="noindex">
+  <script type="module" crossorigin src="./assets/index-B_EL8hRT.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BUp41gSA.css">
+</head>
+<body>
+  <a class="pular" href="#empresa">Pular para o conteúdo</a>
+
+  <header class="barra" data-barra data-tom="claro">
+  <div class="barra__linha">
+    <a class="marca" href="#topo" aria-label="Medi Poços, voltar ao início">
+      <svg class="marca__simbolo" viewBox="0 0 28 28" aria-hidden="true"><path d="M14 3c3.6 4.2 5.6 7 5.6 9.7a5.6 5.6 0 0 1-11.2 0C8.4 10 10.4 7.2 14 3z" fill="currentColor"/><path d="M3.5 19.5 14 24.5l10.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="marca__nome">Medi Poços</span>
+    </a>
+
+    <nav class="barra__nav" aria-label="Principal">
+      <button class="barra__link" type="button" data-menu="aplicacoes" aria-expanded="false" aria-controls="menu-aplicacoes"><span>Aplicações</span></button>
+      <a class="barra__link" href="#servicos"><span>Serviços</span></a>
+      <a class="barra__link" href="#etapas"><span>Como funciona</span></a>
+      <a class="barra__link" href="#duvidas"><span>Dúvidas</span></a>
+    </nav>
+
+    <div class="barra__acoes">
+      <a class="btn btn--p barra__cta" href="https://wa.me/5545999212203?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20perfura%C3%A7%C3%A3o%20de%20po%C3%A7o." target="_blank" rel="noopener">Orçamento</a>
+      <button class="barra__hamb" type="button" aria-label="Abrir o menu" aria-expanded="false" aria-controls="menu-celular">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- menu grande: abre ao passar o cursor, ao clicar e pelo teclado; a foto troca com o item apontado -->
+  <div class="menu" id="menu-aplicacoes" data-menu-painel="aplicacoes" hidden>
+    <div class="menu__dentro">
+      <div class="menu__col">
+        <a class="menu__item" href="#aplicacoes" data-foto="sitio"><span>Sítio e fazenda</span></a>
+        <a class="menu__item" href="#aplicacoes" data-foto="gado"><span>Gado</span></a>
+        <a class="menu__item" href="#aplicacoes" data-foto="horta"><span>Horta</span></a>
+        <a class="menu__item" href="#aplicacoes" data-foto="aviario"><span>Aviário</span></a>
+      </div>
+      <div class="menu__col">
+        <a class="menu__item" href="#aplicacoes" data-foto="casa"><span>Residência</span></a>
+        <a class="menu__item" href="#aplicacoes" data-foto="empresa"><span>Empresa</span></a>
+        <a class="menu__item" href="#aplicacoes" data-foto="industria"><span>Indústria</span></a>
+      </div>
+      <figure class="menu__foto" aria-hidden="true"></figure>
+    </div>
+  </div>
+</header>
+
+<!-- menu do celular: folha que desce do topo com os links grandes -->
+<div class="folha" id="menu-celular" hidden>
+  <nav class="folha__nav" aria-label="Menu">
+    <a class="folha__link" href="#aplicacoes"><span>Aplicações</span></a>
+    <a class="folha__link" href="#servicos"><span>Serviços</span></a>
+    <a class="folha__link" href="#etapas"><span>Como funciona</span></a>
+    <a class="folha__link" href="#pedido"><span>Montar pedido</span></a>
+    <a class="folha__link" href="#duvidas"><span>Dúvidas</span></a>
+  </nav>
+  <a class="btn btn--acento folha__cta" href="https://wa.me/5545999212203?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20perfura%C3%A7%C3%A3o%20de%20po%C3%A7o." target="_blank" rel="noopener">Orçamento pelo WhatsApp <span class="btn__seta"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+</div>
+
+
+  <main>
+    <!-- Hero + pilha: uma cena só, presa enquanto a rolagem conta a história. O vídeo da moldura é o mesmo que o WebGL
+     usa como camada do meio da pilha; sem WebGL (ou com movimento reduzido) ficam a moldura e os textos em coluna. -->
+<section class="cena" id="topo" data-cena data-fundo="cena" aria-label="Medi Poços: perfuração de poços de água">
+  <div class="cena__palco">
+    <div class="cena__fundo" aria-hidden="true"></div>
+
+    <div class="hero__moldura">
+      <video class="hero__video" muted playsinline loop preload="auto" poster="./video/montagem.webp" aria-hidden="true" tabindex="-1">
+        <source src="./video/montagem.mp4" type="video/mp4" media="(min-width: 761px)">
+        <source src="./video/montagem-720.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <canvas class="cena__gl" aria-hidden="true"></canvas>
+
+    <h1 class="hero__titulo linhas">
+      <span class="l" style="--i: 0"><span>Perfuração de poços</span></span>
+      <span class="l" style="--i: 1"><span>em Medianeira</span></span>
+    </h1>
+    <div class="hero__apoio">
+      <p class="hero__p">A solução para levar água até onde você precisa: propriedades rurais, residências e empresas.</p>
+      <div class="hero__acoes">
+        <a class="btn btn--acento" href="https://wa.me/5545999212203?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20perfura%C3%A7%C3%A3o%20de%20po%C3%A7o." target="_blank" rel="noopener">Orçamento pelo WhatsApp <span class="btn__seta"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+        <a class="btn btn--claro" href="#servicos">Conheça os serviços</a>
+      </div>
+    </div>
+
+    <div class="cena__texto cena__texto--centro" data-fase="centro">
+      <h2 class="cena__titulo linhas">
+        <span class="l" style="--i: 0"><span>Por baixo do terreno, a água.</span></span>
+      </h2>
+      <p class="cena__p">Solo, argila e rocha mudam de um lugar para outro. A perfuração atravessa essas camadas em busca da água.</p>
+    </div>
+
+    <div class="cena__texto cena__texto--esq" data-fase="produto">
+      <h2 class="cena__titulo linhas">
+        <span class="l" style="--i: 0"><span>O poço começa</span></span>
+        <span class="l" style="--i: 1"><span>pelo terreno.</span></span>
+      </h2>
+      <p class="cena__p">Conte onde fica o local e para que você precisa da água. A equipe avalia essas informações antes de apresentar o orçamento.</p>
+      <a class="btn btn--acento cena__btn" href="#pedido">Montar meu pedido <span class="btn__seta"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    </div>
+
+    <div class="cena__texto cena__texto--dir" data-fase="engenharia">
+      <h2 class="cena__titulo linhas">
+        <span class="l" style="--i: 0"><span>Da perfuração</span></span>
+        <span class="l" style="--i: 1"><span>à construção.</span></span>
+      </h2>
+      <p class="cena__p">A Medi Poços perfura e constrói poços de água na cidade e no campo.</p>
+      <a class="btn btn--acento cena__btn" href="#servicos">Ver os serviços <span class="btn__seta"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+    <!-- Apresentação: o cartão de cor sobe por cima da pilha ainda presa; a frase acende numa varredura, linha a linha, presa
+     à rolagem; a foto em pé troca deslizando em três marcos. -->
+<section class="prova" id="empresa" data-fundo="tinta" data-cena aria-labelledby="empresa-titulo">
+  <div class="prova__palco">
+    <div class="prova__quadro">
+      <div class="prova__cartao">
+        <h2 class="prova__frase" id="empresa-titulo" data-varre>Cada terreno pede o seu poço.</h2>
+        <p class="prova__fonte">A Medi Poços Artesiano fica em Medianeira, no Paraná. Perfura e constrói poços de água para quem vive, planta, cria ou produz.</p>
+      </div>
+      <figure class="prova__janela" aria-label="Imagens ilustrativas da perfuração">
+        <div class="prova__fotos">
+          <img src="./img/prova/rocha.webp" width="760" height="950" alt="Mãos de luva seguram pedaços de rocha escura sobre a terra vermelha" decoding="async">
+          <img src="./img/prova/haste.webp" width="760" height="950" alt="Dois trabalhadores de capacete encaixam uma haste de perfuração" decoding="async" loading="lazy">
+          <img src="./img/prova/tubos.webp" width="760" height="950" alt="Tubos de aço empilhados ao lado de uma lavoura" decoding="async" loading="lazy">
+        </div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+    <!-- Aplicações: a última palavra do título troca sozinha e as miniaturas correm num arco embaixo dele, como um disco
+     que gira um passo por troca. A do alto do arco é a aplicação da vez. Dá para arrastar o disco e clicar numa foto. -->
+<section class="setores" id="aplicacoes" data-fundo="nevoa" data-painel aria-labelledby="aplicacoes-titulo">
+  <div class="setores__topo">
+    <h2 class="h2 setores__titulo linhas" id="aplicacoes-titulo">
+      <span class="l" style="--i: 0"><span>Um poço de água</span></span>
+      <span class="l" style="--i: 1"><span>para <span class="troca"><span class="troca__palavra is-vez">o sítio</span></span></span></span>
+    </h2>
+    <a class="btn btn--p entra" style="--i: 3" href="#pedido">Montar meu pedido <span class="btn__seta"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+  </div>
+  <div class="disco" data-disco aria-hidden="true"><div class="disco__roda"></div></div>
+  <p class="so-leitor">Poços de água para sítios e fazendas, residências, criação de gado, hortas, aviários, empresas e indústrias.</p>
+</section>
+
+    <!-- Serviços: os dois que a empresa confirmou, com foto, e dois cartões de consulta (região e avaliações). -->
+<section class="servicos" id="servicos" data-fundo="nevoa" data-fica aria-labelledby="servicos-titulo">
+  <div class="cont">
+    <h2 class="h2 linhas servicos__titulo" id="servicos-titulo">
+      <span class="l" style="--i: 0"><span>Perfurar e construir</span></span>
+    </h2>
+    <div class="servicos__grade">
+      <a class="servico servico--largo entra" style="--i: 0" href="https://wa.me/5545999212203?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20perfura%C3%A7%C3%A3o%20de%20po%C3%A7o." target="_blank" rel="noopener">
+        <span class="servico__foto"><img src="./img/servicos/perfuracao.webp" width="1400" height="840" alt="Dois trabalhadores de capacete e protetor de ouvido guiam a haste de uma perfuratriz" loading="lazy" decoding="async"></span>
+        <h3 class="h3">Perfuração de poços</h3>
+        <p class="corpo">A perfuratriz abre caminho pelas camadas do terreno em busca da água.</p>
+      </a>
+      <a class="servico entra" style="--i: 1" href="https://wa.me/5545999212203?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20constru%C3%A7%C3%A3o%20de%20po%C3%A7o." target="_blank" rel="noopener">
+        <span class="servico__foto"><img src="./img/servicos/construcao.webp" width="1000" height="840" alt="Tubos de aço empilhados, usados no revestimento do poço" loading="lazy" decoding="async"></span>
+        <h3 class="h3">Construção de poços</h3>
+        <p class="corpo">O poço é construído para o uso que você precisa.</p>
+      </a>
+      <a class="consulta consulta--cor entra" style="--i: 2" href="https://wa.me/5545999212203?text=Ol%C3%A1!%20Gostaria%20de%20saber%20se%20a%20Medi%20Po%C3%A7os%20atende%20a%20minha%20regi%C3%A3o." target="_blank" rel="noopener">
+        <h3 class="consulta__titulo">Atende a sua região?</h3>
+        <p class="corpo">Entre em contato para consultar a disponibilidade de atendimento na sua região.</p>
+      </a>
+      <a class="consulta consulta--tinta entra" style="--i: 3" href="https://www.google.com/search?q=Medi+Po%C3%A7os+Artesiano+Medianeira" target="_blank" rel="noopener">
+        <h3 class="consulta__titulo">Veja as avaliações no Google</h3>
+        <p class="corpo">Leia o que os clientes escreveram na página da empresa.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+    <!-- Etapas: três colunas em sanfona. A ativa abre, ganha a cor e desenha a etapa em linha; troca no hover, no foco,
+     no clique e no toque (nunca pela rolagem). -->
+<section class="camadas" id="etapas" data-fundo="papel" data-painel aria-labelledby="etapas-titulo">
+  <div class="cont">
+    <h2 class="h2 linhas camadas__titulo" id="etapas-titulo">
+      <span class="l" style="--i: 0"><span>Do contato ao poço</span></span>
+    </h2>
+    <div class="sanfona">
+      <article class="aba is-ativa entra" style="--i: 1" data-aba tabindex="0">
+        <svg class="aba__desenho" viewBox="0 0 320 240" aria-hidden="true">
+          <path pathLength="1" d="M34 24h170a16 16 0 0 1 16 16v62a16 16 0 0 1-16 16H84l-34 28v-28H34a16 16 0 0 1-16-16V40a16 16 0 0 1 16-16z"/>
+          <path pathLength="1" d="M46 58h146M46 84h94"/>
+          <path pathLength="1" d="M244 112h42a16 16 0 0 1 16 16v46a16 16 0 0 1-16 16h-18v26l-32-26h-76a16 16 0 0 1-16-16v-32"/>
+        </svg>
+        <h3 class="h3 aba__titulo">Você conta o que precisa</h3>
+        <p class="aba__texto">Pelo WhatsApp, diga onde fica o local e para que a água será usada.</p>
+        <a class="btn btn--p btn--claro aba__btn" href="#pedido">Montar pedido <span class="btn__seta"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+      </article>
+
+      <article class="aba entra" style="--i: 2" data-aba tabindex="0">
+        <svg class="aba__desenho" viewBox="0 0 320 240" aria-hidden="true">
+          <path pathLength="1" d="M14 104c40-26 80 18 130 0s90-22 162 2"/>
+          <path pathLength="1" d="M14 142c50-16 90 18 140 4s100-18 152 4"/>
+          <path pathLength="1" d="M14 180c40-12 80 16 140 6s110-14 152 2"/>
+          <path pathLength="1" d="M14 218c60-8 100 10 150 2s100-8 142 0"/>
+          <path pathLength="1" d="M160 94c-22-26-31-38-31-51a31 31 0 0 1 62 0c0 13-9 25-31 51z"/>
+          <circle class="cheio" cx="160" cy="43" r="9"/>
+        </svg>
+        <h3 class="h3 aba__titulo">A equipe avalia o local</h3>
+        <p class="aba__texto">As informações do terreno e do uso da água orientam a proposta.</p>
+        <a class="btn btn--p btn--claro aba__btn" href="#duvidas">O que enviar <span class="btn__seta"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+      </article>
+
+      <article class="aba entra" style="--i: 3" data-aba tabindex="0">
+        <svg class="aba__desenho" viewBox="0 0 320 240" aria-hidden="true">
+          <path pathLength="1" d="M14 82h116M190 82h116"/>
+          <path pathLength="1" d="M130 82v142M190 82v142"/>
+          <path pathLength="1" d="M146 18v166M174 18v166M136 18h48"/>
+          <path pathLength="1" d="M146 184h28l-14 26z"/>
+          <path pathLength="1" d="M14 138c30-12 60 10 116 0M190 138c30-10 70 12 116 0"/>
+          <path pathLength="1" d="M14 192c30-12 60 10 116 0M190 192c30-10 70 12 116 0"/>
+        </svg>
+        <h3 class="h3 aba__titulo">O serviço fica combinado</h3>
+        <p class="aba__texto">Você recebe as condições e o orçamento. Com tudo acertado, o serviço é alinhado com você.</p>
+        <a class="btn btn--p btn--claro aba__btn" href="https://wa.me/5545999212203?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20perfura%C3%A7%C3%A3o%20de%20po%C3%A7o." target="_blank" rel="noopener">Pedir orçamento <span class="btn__seta"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+    <!-- Pedido: a pessoa escolhe o uso, diz a cidade e vê a mensagem do WhatsApp se escrever ao lado. Nada é enviado pela
+     página: o botão só abre a conversa com o texto pronto. Sem JS, o botão leva a mensagem padrão. -->
+<section class="pedido" id="pedido" data-fundo="papel" aria-labelledby="pedido-titulo">
+  <div class="cont pedido__dentro">
+    <div class="pedido__lado">
+      <h2 class="h2 linhas pedido__titulo" id="pedido-titulo">
+        <span class="l" style="--i: 0"><span>Para onde vai</span></span>
+        <span class="l" style="--i: 1"><span>a água?</span></span>
+      </h2>
+      <form class="pedido__form" data-pedido>
+        <fieldset class="escolhas entra" style="--i: 1">
+          <legend class="so-leitor">Uso da água</legend>
+          <label class="escolha"><input type="radio" name="uso" value="um sítio ou fazenda" data-foto="sitio"><span>Sítio ou fazenda</span></label>
+          <label class="escolha"><input type="radio" name="uso" value="uma residência" data-foto="casa"><span>Residência</span></label>
+          <label class="escolha"><input type="radio" name="uso" value="criação de animais" data-foto="gado"><span>Animais</span></label>
+          <label class="escolha"><input type="radio" name="uso" value="irrigação" data-foto="horta"><span>Irrigação</span></label>
+          <label class="escolha"><input type="radio" name="uso" value="uma empresa" data-foto="empresa"><span>Empresa</span></label>
+          <label class="escolha"><input type="radio" name="uso" value="uma indústria" data-foto="industria"><span>Indústria</span></label>
+        </fieldset>
+        <label class="campo entra" style="--i: 2"><span>Cidade ou localidade</span>
+          <input type="text" name="local" maxlength="80" autocomplete="address-level2" enterkeyhint="done">
+        </label>
+        <fieldset class="escolhas entra" style="--i: 3">
+          <legend>Já existe poço no local?</legend>
+          <label class="escolha"><input type="radio" name="poco" value="Ainda não há poço no local."><span>Não</span></label>
+          <label class="escolha"><input type="radio" name="poco" value="Já existe um poço no local."><span>Sim</span></label>
+          <label class="escolha"><input type="radio" name="poco" value="Não sei se existe poço no local."><span>Não sei</span></label>
+        </fieldset>
+      </form>
+    </div>
+    <div class="pedido__previa entra" style="--i: 2">
+      <div class="pedido__fotos" aria-hidden="true"><img class="is-vez" data-nome="sitio" src="./img/menu/sitio.webp" width="1120" height="630" alt="" loading="lazy" decoding="async"></div>
+      <div class="pedido__conversa">
+        <p class="pedido__mensagem" data-mensagem aria-live="polite">Olá! Gostaria de solicitar um orçamento para perfuração de poço.</p>
+        <a class="btn btn--acento pedido__btn" data-enviar href="https://wa.me/5545999212203?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20perfura%C3%A7%C3%A3o%20de%20po%C3%A7o." target="_blank" rel="noopener">Abrir no WhatsApp <span class="btn__seta"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Dúvidas: as perguntas e respostas daqui também viram os dados que o Google lê (vite.config.js). -->
+<section class="duvidas" id="duvidas" data-fundo="papel" data-fica aria-labelledby="duvidas-titulo">
+  <div class="cont duvidas__dentro">
+    <h2 class="h2 linhas" id="duvidas-titulo">
+      <span class="l" style="--i: 0"><span>Antes de pedir</span></span>
+      <span class="l" style="--i: 1"><span>o orçamento</span></span>
+    </h2>
+    <div class="duvidas__lista entra" style="--i: 1">
+      <details class="duvida" name="duvidas" open>
+        <summary>Como solicito um orçamento?</summary>
+        <p>Envie uma mensagem para o WhatsApp <span class="fone">(45) 99921-2203</span> ou monte o pedido nesta página e abra a conversa com o texto pronto.</p>
+      </details>
+      <details class="duvida" name="duvidas">
+        <summary>Quais informações devo enviar?</summary>
+        <p>Diga a cidade ou localidade, para que a água será usada e se já existe poço no local. A equipe pede o que mais for necessário.</p>
+      </details>
+      <details class="duvida" name="duvidas">
+        <summary>A profundidade é definida antes da visita?</summary>
+        <p>A profundidade depende das condições do terreno. Por isso a equipe avalia as informações do local antes de apresentar as condições do serviço.</p>
+      </details>
+      <details class="duvida" name="duvidas">
+        <summary>Quais regiões são atendidas?</summary>
+        <p>A Medi Poços fica em Medianeira, no Paraná. Entre em contato para consultar a disponibilidade de atendimento na sua região.</p>
+      </details>
+      <details class="duvida" name="duvidas">
+        <summary>Quais serviços a Medi Poços oferece?</summary>
+        <p>Perfuração e construção de poços de água para propriedades rurais, residências e empresas.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+    <!-- Fecho: o painel de cor sobe como cartão. À direita, as camadas do terreno em linha se juntam com a rolagem. -->
+<section class="fecho" id="contato" data-fundo="fecho" data-painel data-fecho aria-labelledby="contato-titulo">
+  <div class="cont fecho__dentro">
+    <div class="fecho__texto">
+      <h2 class="fecho__titulo linhas" id="contato-titulo">
+        <span class="l" style="--i: 0"><span>Precisa de um</span></span>
+        <span class="l" style="--i: 1"><span>poço de água?</span></span>
+      </h2>
+      <p class="corpo fecho__p entra" style="--i: 2">Chame no WhatsApp <span class="fone">(45) 99921-2203</span> e conte onde fica o local.</p>
+      <a class="btn btn--claro fecho__btn entra" style="--i: 3" href="https://wa.me/5545999212203?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20perfura%C3%A7%C3%A3o%20de%20po%C3%A7o." target="_blank" rel="noopener">Solicitar orçamento <span class="btn__seta"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    </div>
+    <canvas class="fecho__desenho" aria-hidden="true"></canvas>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="rodape" data-fundo="tinta">
+  <div class="rodape__topo">
+    <a class="rodape__marca" href="#topo" aria-label="Voltar ao início">
+      <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 3c3.6 4.2 5.6 7 5.6 9.7a5.6 5.6 0 0 1-11.2 0C8.4 10 10.4 7.2 14 3z" fill="currentColor"/><path d="M3.5 19.5 14 24.5l10.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+    <nav class="rodape__col" aria-label="Rodapé">
+      <a class="rodape__link" href="#servicos"><span>Serviços</span></a>
+      <a class="rodape__link" href="#aplicacoes"><span>Aplicações</span></a>
+      <a class="rodape__link" href="#etapas"><span>Como funciona</span></a>
+      <a class="rodape__link" href="#duvidas"><span>Dúvidas</span></a>
+    </nav>
+    <div class="rodape__col">
+      <a class="rodape__link" href="https://wa.me/5545999212203?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20perfura%C3%A7%C3%A3o%20de%20po%C3%A7o." target="_blank" rel="noopener"><span>WhatsApp <span class="fone">(45) 99921-2203</span></span></a>
+      <p class="rodape__texto">Medianeira, Paraná</p>
+    </div>
+  </div>
+  <p class="rodape__frase linhas">
+    <span class="l" style="--i: 0"><span>Água até onde</span></span>
+    <span class="l" style="--i: 1"><span>você precisa.</span></span>
+  </p>
+  <div class="rodape__pe">
+    <p>© 2026 Medi Poços Artesiano</p>
+    <p>Imagens ilustrativas</p>
+  </div>
+</footer>
+
+
+</body>
+</html>
